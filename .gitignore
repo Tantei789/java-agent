@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Memory
+memory.json
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.venv/
+env/
